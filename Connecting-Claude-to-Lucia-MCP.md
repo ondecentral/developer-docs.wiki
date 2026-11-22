@@ -1,6 +1,7 @@
 Short guide for connecting Claude to the Lucia outreach MCP server. Proposed page content below.
 
 ---
+# Part I: Claude CLI 
 
 ## Connect Claude to Lucia (MCP)
 
@@ -45,3 +46,7 @@ On a Team/Enterprise plan, an org owner may need to add the connector first.
 ### What you can do
 
 The server exposes these tools: `list_campaigns`, `create_campaign`, `campaign_results`, `pause_campaign`, `list_audiences`, `create_audience`, `import_contacts`, `draft_campaign`, `list_drafts`, `view_draft`, `request_approval`, `outreach_stats`, and others.
+
+# Part II Claude Desktop
+
+<img width="1056" height="828" alt="image" src="https://github.com/user-attachments/assets/c1c7190c-8a4f-4c2a-864f-5bb4187d0e04" />
